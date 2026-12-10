@@ -1,0 +1,64 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #edf0e7;
+  background: #141711;
+
+  --background: #141711;
+  --text: #edf0e7;
+  --muted: #929c87;
+  --accent: #b8da73;
+  --border: #292f24;
+
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #b8da7340;
+  color: #ffffff;
+}
+.upload { padding: 14px; border-radius: 12px; background: white;
+  border: 1px solid #cfc4f4; cursor: pointer; }
