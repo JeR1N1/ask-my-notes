@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   font-family: "Segoe UI", Arial, sans-serif;
   color: #edf0e7;
   background: #141711;
@@ -60,5 +60,3 @@ a:focus-visible {
   background: #b8da7340;
   color: #ffffff;
 }
-.upload { padding: 14px; border-radius: 12px; background: white;
-  border: 1px solid #cfc4f4; cursor: pointer; }
