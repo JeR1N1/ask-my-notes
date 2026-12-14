@@ -197,11 +197,11 @@ By combining document retrieval, AI-powered question answering, autonomous agent
 
 ## 👩‍💻 Developer
 
-**Kavya Suresh**
+**Jerin Thomas**
 
-GitHub: [@kavya670](https://github.com/kavya670)
+GitHub: https://github.com/JeR1N1.
 
-**Repository:** [Ask My Notes](https://github.com/kavya670/ask-my-notes)
+**Repository:** [Ask My Notes](https://github.com/JeR1N1/ask-my-notes)
 
 ---
 
